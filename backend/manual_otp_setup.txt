@@ -1,0 +1,38 @@
+MANUAL OTP TABLE SETUP INSTRUCTIONS
+
+Since command line MySQL is not working, please follow these steps:
+
+1. Open MySQL Command Line Client or any MySQL GUI tool (like HeidiSQL, MySQL Workbench, etc.)
+
+2. Connect to MySQL with:
+   - Host: localhost
+   - User: root
+   - Password: [your MySQL password]
+
+3. Select the loan_management database:
+   USE loan_management;
+
+4. Run this SQL command to create the OTP table:
+
+CREATE TABLE IF NOT EXISTS otp_verification (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT NOT NULL,
+    cnic_number VARCHAR(20) NOT NULL,
+    contact_value VARCHAR(100) NOT NULL, -- email or phone
+    contact_type ENUM('email', 'phone') NOT NULL,
+    otp_code VARCHAR(6) NOT NULL,
+    expiry_time TIMESTAMP NOT NULL,
+    is_used BOOLEAN DEFAULT FALSE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+    INDEX idx_otp_code (otp_code),
+    INDEX idx_cnic_contact (cnic_number, contact_value),
+    INDEX idx_expiry (expiry_time)
+);
+
+5. Verify table creation:
+   DESCRIBE otp_verification;
+
+6. The OTP system will work after this table is created.
+
+Alternative: Copy the content from add_otp_table.sql and paste directly into MySQL client.
