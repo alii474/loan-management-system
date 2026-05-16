@@ -4,12 +4,19 @@
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-00000f?style=for-the-badge&logo=mysql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+</div>
+
+<div align="center">
+
+![Status](https://img.shields.io/badge/Status-Production--Ready-success?style=flat-square)
+![Currency](https://img.shields.io/badge/Currency-PKR--Supported-blue?style=flat-square)
+![Security](https://img.shields.io/badge/Security-JWT--RateLimited-red?style=flat-square)
+![UI](https://img.shields.io/badge/Design-Premium--Glassmorphism-purple?style=flat-square)
+![Fullstack](https://img.shields.io/badge/Stack-Fullstack-orange?style=flat-square)
 
 </div>
 
@@ -18,20 +25,22 @@
 ## 🚀 Overview
 A premium, full-stack financial application designed to streamline the loan application and management process. This system features real-time EMI calculations, automated repayment schedules, and robust security protocols—all wrapped in a stunning, modern user interface.
 
+### 🏷️ Project Tags
+`loan-management` • `emi-calculator` • `financial-app` • `authentication` • `responsive-design` • `premium-ui` • `javascript` • `fullstack`
+
+---
+
 ## ✨ Key Features
-- **Premium UI**: Modern design with glassmorphism, animations, and responsive layout.
-- **EMI Calculator**: Real-time loan repayment estimation using reducing balance logic.
-- **Authentication**: Secure login/signup with JWT, password hashing, and rate limiting.
-- **Admin Dashboard**: Comprehensive controls for loan approval and user management.
-- **PKR Localization**: Custom-tailored for the Pakistani market (CNIC & PKR support).
+- **💎 Premium UI**: Modern design with glassmorphism, animations, and responsive layout.
+- **🧮 EMI Calculator**: Real-time loan repayment estimation using reducing balance logic.
+- **🔒 Authentication**: Secure login/signup with JWT, password hashing, and rate limiting.
+- **🛠️ Admin Dashboard**: Comprehensive controls for loan approval and user management.
+- **🇵🇰 PKR Localization**: Custom-tailored for the Pakistani market (CNIC & PKR support).
 
 ## 🛠️ Tech Stack
 - **Frontend**: React 18, TypeScript, Tailwind CSS, Lucide Icons, Vite.
 - **Backend**: Node.js, Express.js.
 - **Database**: MySQL with Connection Pooling.
-
-## 📦 Topics
-`react`, `nodejs`, `express`, `mysql`, `typescript`, `loan-management`, `emi-calculator`, `fullstack`, `tailwind-css`, `javascript`, `financial-app`, `authentication`, `jwt`, `responsive-design`, `premium-ui`
 
 ---
 
